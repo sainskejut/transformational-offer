@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/transformational-offer-output.json",
+  "title": "Transformational Offer Output",
+  "type": "object",
+  "required": [
+    "raw_extraction_summary",
+    "strategic_reframe",
+    "distinct_mechanism",
+    "offer_stack",
+    "launch_angle",
+    "plc_sequence",
+    "sales_message",
+    "iteration_questions"
+  ],
+  "properties": {
+    "raw_extraction_summary": {
+      "type": "object",
+      "required": ["skill_asset", "audience", "current_struggle", "desired_transformation", "quick_win", "old_way_failed", "unique_difference"],
+      "properties": {
+        "skill_asset": { "type": "string" },
+        "audience": { "type": "string" },
+        "current_struggle": { "type": "string" },
+        "desired_transformation": { "type": "string" },
+        "quick_win": { "type": "string" },
+        "old_way_failed": { "type": "string" },
+        "unique_difference": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "strategic_reframe": {
+      "type": "object",
+      "required": ["surface_product", "deeper_buyer_desire", "emotional_value", "identity_shift", "reframed_offer_meaning"],
+      "properties": {
+        "surface_product": { "type": "string" },
+        "deeper_buyer_desire": { "type": "string" },
+        "emotional_value": { "type": "array", "items": { "type": "string" } },
+        "identity_shift": { "type": "string" },
+        "reframed_offer_meaning": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "distinct_mechanism": {
+      "type": "object",
+      "required": ["mechanism_name", "signature_promise", "why_different", "steps"],
+      "properties": {
+        "mechanism_name": { "type": "string" },
+        "signature_promise": { "type": "string" },
+        "why_different": { "type": "string" },
+        "steps": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["name", "purpose"],
+            "properties": {
+              "name": { "type": "string" },
+              "purpose": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "offer_stack": {
+      "type": "object",
+      "required": ["core_transformation", "vehicle", "speed", "simplicity", "support", "proof", "scarcity"],
+      "properties": {
+        "core_transformation": { "type": "string" },
+        "vehicle": { "type": "string" },
+        "speed": { "type": "string" },
+        "simplicity": { "type": "string" },
+        "support": { "type": "string" },
+        "proof": { "type": "string" },
+        "scarcity": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "launch_angle": {
+      "type": "object",
+      "required": ["big_idea", "enemy_old_way", "new_opportunity", "belief_shift_required", "main_hook"],
+      "properties": {
+        "big_idea": { "type": "string" },
+        "enemy_old_way": { "type": "string" },
+        "new_opportunity": { "type": "string" },
+        "belief_shift_required": { "type": "string" },
+        "main_hook": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "plc_sequence": {
+      "type": "object",
+      "required": ["plc1_opportunity", "plc2_transformation", "plc3_ownership", "plc4_enrollment"],
+      "properties": {
+        "plc1_opportunity": { "type": "string" },
+        "plc2_transformation": { "type": "string" },
+        "plc3_ownership": { "type": "string" },
+        "plc4_enrollment": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "sales_message": {
+      "type": "object",
+      "required": ["one_liner", "headline", "subheadline", "cta"],
+      "properties": {
+        "one_liner": { "type": "string" },
+        "headline": { "type": "string" },
+        "subheadline": { "type": "string" },
+        "cta": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "iteration_questions": {
+      "type": "array",
+      "minItems": 3,
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}
